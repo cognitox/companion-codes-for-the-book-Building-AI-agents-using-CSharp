@@ -1,0 +1,8 @@
+# Building AI Agents Using C#
+# Chapter 5: Prompt Engineering for Agentic Applications
+# Section 5.5 — Chain-of-Thought: Asking the Model to Reason
+# Reference: Chapter 5, §5.5
+# ----------------------------------------------------------------------
+
+"Think through this step by step, then give your final answer
+ on a new line prefixed with 'ANSWER:'."

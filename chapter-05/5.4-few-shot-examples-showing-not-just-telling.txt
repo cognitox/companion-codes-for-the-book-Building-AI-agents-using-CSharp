@@ -1,0 +1,23 @@
+# Building AI Agents Using C#
+# Chapter 5: Prompt Engineering for Agentic Applications
+# Section 5.4 — Few-Shot Examples: Showing, Not Just Telling
+# Reference: Chapter 5, §5.4
+# ----------------------------------------------------------------------
+
+Classify each message as BUG, FEATURE, or QUESTION.
+
+Example 1
+Message: "The app crashes when I click save."
+Category: BUG
+
+Example 2
+Message: "It would be great if I could export to PDF."
+Category: FEATURE
+
+Example 3
+Message: "How do I change my password?"
+Category: QUESTION
+
+Now classify:
+Message: "The dashboard shows the wrong total after I add an item."
+Category:

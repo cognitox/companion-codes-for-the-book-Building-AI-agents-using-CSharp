@@ -1,0 +1,12 @@
+# Building AI Agents Using C#
+# Chapter 5: Prompt Engineering for Agentic Applications
+# Section 5.3 — Being Specific: The Golden Rule
+# Reference: Chapter 5, §5.3
+# ----------------------------------------------------------------------
+
+WEAK:   "Summarize the feedback."
+
+STRONG: "Summarize the customer feedback below in exactly three bullet
+         points. Each bullet must name one concrete issue and how many
+         customers mentioned it. Ignore compliments. If no issues are
+         present, reply 'No issues found.'"

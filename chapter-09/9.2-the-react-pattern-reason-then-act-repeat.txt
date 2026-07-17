@@ -1,0 +1,12 @@
+# Building AI Agents Using C#
+# Chapter 9: Planning, Reasoning, and Multi-Step Workflows
+# Section 9.2 — The ReAct Pattern: Reason, Then Act, Repeat
+# Reference: Chapter 9, §9.2
+# ----------------------------------------------------------------------
+
+You have access to tools. To solve the user's request:
+1. Think about what information you still need.
+2. If a tool can get it, call the tool.
+3. When you have everything, give a final answer.
+
+Work one step at a time. Do not guess values you can look up.
